@@ -138,7 +138,7 @@ Inductive Rules and Overlaid Data Structures (Quentin Petitjean) </li>
 with Permissions and Domain Variables (Nicolas Peltier) </li>
 		</ul>
 	</li>
-  	<li> Seventh plenary meeting on January 29-30 2025 (Saclay).
+  	<li> Seventh plenary meeting on January 29-30 2026 (Saclay).
 		<ul>
 			<li> Compositional Shape Analysis with Shared Abduction and Biabductive Loop Acceleration  (Adam Rogalewicz, joint Verification seminar at IRIF)</li>
  		    <li> Bifurcation Logic: Separation Through Ordering (D. Méry)</li> 	
@@ -152,6 +152,7 @@ Automated Tools for Inductive Reasoning in Separation Logic
 	</strong>(ENS Saclay).
 	</li>
 		</ul>
+<li> Last plenary meeting on December 16 2026 (visio).
 <hr> 
 
 
