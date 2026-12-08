@@ -153,6 +153,14 @@ Automated Tools for Inductive Reasoning in Separation Logic
 	</li>
 		</ul>
 <li> Last plenary meeting on December 16 2026 (visio).
+			<ul>
+			<li>The Logic of Bunched Implications is Undecidable, Mechanized in Rocq (D. Larchey-Wending) </li>
+ 		    <li>Refined Complexity Results for the Entailment Problem in Separation Logic (N. Peltier)</li> 	
+			<li>A Superposition Calculus for Separation Logic (T. Bozec)</li>
+            <li>Canonical Algebras for k-Connected Graphs of Tree-Width k (R. Iosif)</li>
+   		    <li>Final report</li>
+</ul>
+</li>
 <hr> 
 
 
