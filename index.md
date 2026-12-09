@@ -13,7 +13,7 @@
 
 <p>
 NARCO is a research project funded by the <a href="https://anr.fr/">French National
-Research Agency</a> (ANR) under grant <a href="https://doi.org/10.67599/ANR-21-CE48-0011">ANR-21-CE48-0011</a>.</p>
+Research Agency</a> (ANR) under grant <a href="https://doi.org/10.67599/ANR-21-CE48-0011">doi.org/10.67599/ANR-21-CE48-0011</a>.</p>
 
 <p>
 It is devoted to reasoning on non-aggregative resource composition in separation logic.</p>
