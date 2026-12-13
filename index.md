@@ -8,7 +8,7 @@
 <a href="#events">Events</a> &nbsp;
 <a href="https://anr.hal.science/search/index/?q=*&anrProjectReference_s=ANR-21-CE48-0011">Publications</a> &nbsp;
 <a href="#contact">Contact</a> &nbsp;
-<a href="https://lejournal.cnrs.fr/nos-blogs/focus-sciences/lart-de-modeliser-des-systemes-informatiques-complexes">Focus Science CNRS</a>
+<a href="https://lejournal.cnrs.fr/nos-blogs/focus-sciences/lart-de-modeliser-des-systemes-informatiques-complexes">Focus Sciences CNRS</a>
 </center>
 
 <p>
