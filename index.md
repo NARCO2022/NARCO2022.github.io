@@ -157,7 +157,7 @@ Automated Tools for Inductive Reasoning in Separation Logic
 			<li>The Logic of Bunched Implications is Undecidable, Mechanized in Rocq (D. Larchey-Wending) </li>
  		    <li>Refined Complexity Results for the Entailment Problem in Separation Logic (N. Peltier)</li> 	
 			<li>A Superposition Calculus for Separation Logic (T. Bozec)</li>
-            <li>Canonical Algebras for k-Connected Graphs of Tree-Width k (R. Iosif)</li>
+            <li>Robust and effective recognisability for graphs of small tree-width (R. Iosif)</li>
    		    <li>Final report</li>
 </ul>
 </li>
